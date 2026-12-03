@@ -29,7 +29,7 @@
     "@commitlint/read": "21.2.3",
     "git-raw-commits": "5.0.1",
     "node-fetch": "3.3.2",
-    "tar": "7.5.23"
+    "tar": "7.5.24"
   },
   "devDependencies": {
     "@vercel/ncc": "0.45.0",
